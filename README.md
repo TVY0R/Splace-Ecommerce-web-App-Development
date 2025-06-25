@@ -3,11 +3,13 @@
 
 
 
-Splace Development
+
+# Splace Development
 
 Splace is a secure, mobile-first platform for peer-to-peer (P2P) commerce, focusing on secondhand goods in emerging markets like Nigeria. This repository contains the source code, documentation, and development roadmap for building the Splace platform.
 ⸻
-Repository Structure
+# Repository Structure
+
 ├── README.md                   # Overview of the project
 ├── docs/                       # Documentation files
 │   ├── Architecture.md         # System architecture documentation
@@ -23,14 +25,14 @@ Repository Structure
 │   ├── db_migration/           # Database migration scripts
 │   └── api_tests/              # API test scripts
 ⸻
-Project Goals
+# Project Goals
 1. Build a Trusted Ecosystem: Onboard 5,000+ KYC-verified sellers in 6 months.
 2. Enable Safe Payments: Facilitate ₦50 million in escrow-protected transactions within the first 6 months.
 3. Deliver a Best-in-Class Mobile Experience: Achieve a DAU/MAU ratio of ≥25% within 90 days post-launch.
 4. Drive Community Trust: Maintain an average buyer satisfaction rating of ≥75%.
 5. Promote Sustainability: Highlight reuse and waste reduction metrics for 80% of product listings within 12 months.
 ⸻
-Development Roadmap
+# Development Roadmap
 – Phase 3: Development Setup & Architecture (June 1 - June 28)System Architecture
 – Define the system's microservices and communication protocols.
 – Document architecture in docs/Architecture.md.
@@ -44,7 +46,7 @@ Development Roadmap
 – Implement OAuth2.0, data encryption, and escrow logic.
 – Outline strategies in docs/Security.md.
 ⸻
-Contributing
+# Contributing
 
 We welcome contributions to Splace! To get started:
 1. Fork this repository.
