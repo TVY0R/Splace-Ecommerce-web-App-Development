@@ -64,5 +64,5 @@ Contact
 For inquiries, please reach out to the Splace development team:
 
 – Dev-Team Leader: Joshua Chibuisi
+
 – Assistant Dev-Team : Abiola D. Mustapha
-⸻
