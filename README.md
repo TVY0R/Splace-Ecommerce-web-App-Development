@@ -62,6 +62,7 @@ This project is licensed under the MIT License. See LICENSE for details.
 Contact
 
 For inquiries, please reach out to the Splace development team:
-– Dev-Team Leader:Joshua Chibuisi
-– Assistant Dev-Team :Abiola D. Mustapha
+
+– Dev-Team Leader: Joshua Chibuisi
+– Assistant Dev-Team : Abiola D. Mustapha
 ⸻
