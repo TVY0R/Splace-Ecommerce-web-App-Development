@@ -1,15 +1,16 @@
 # Splace-Ecommerce-web-App-Development
-"Splace Development - A secure, mobile-first platform revolutionizing peer-to-peer commerce in Nigeria. Splace integrates seller verification, escrow payments, and seamless user experiences to build trust in the secondhand marketplace."
+"Splace Development - A secure, mobile-first platform revolutionizing peer-to-peer commerce in Nigeria. 
+Splace integrates seller verification, escrow payments, and seamless user experiences to build trust in the secondhand marketplace."
 
 
 
 
 # Splace Development
+Splace is a secure, mobile-first platform for peer-to-peer (P2P) commerce, focusing on secondhand goods in emerging markets like Nigeria. 
+This repository contains the source code, documentation, and development roadmap for building the Splace platform.
 
-Splace is a secure, mobile-first platform for peer-to-peer (P2P) commerce, focusing on secondhand goods in emerging markets like Nigeria. This repository contains the source code, documentation, and development roadmap for building the Splace platform.
 ⸻
 # Repository Structure
-
 ├── README.md                   # Overview of the project
 ├── docs/                       # Documentation files
 │   ├── Architecture.md         # System architecture documentation
@@ -24,6 +25,7 @@ Splace is a secure, mobile-first platform for peer-to-peer (P2P) commerce, focus
 ├── scripts/                    # Utility scripts for development
 │   ├── db_migration/           # Database migration scripts
 │   └── api_tests/              # API test scripts
+-
 
 
 # Project Goals
