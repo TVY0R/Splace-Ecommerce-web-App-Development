@@ -24,7 +24,8 @@ Splace is a secure, mobile-first platform for peer-to-peer (P2P) commerce, focus
 ├── scripts/                    # Utility scripts for development
 │   ├── db_migration/           # Database migration scripts
 │   └── api_tests/              # API test scripts
-⸻
+
+
 # Project Goals
 1. Build a Trusted Ecosystem: Onboard 5,000+ KYC-verified sellers in 6 months.
 2. Enable Safe Payments: Facilitate ₦50 million in escrow-protected transactions within the first 6 months.
