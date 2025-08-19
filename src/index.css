@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-montserrat;
+  }
+}
+
+@layer components {
+  .login-container {
+    @apply flex flex-col md:flex-row h-screen;
+  }
+
+  .other-container {
+    @apply flex items-center justify-center h-screen bg-gray-200;
+  }
+
+  .other-form-container {
+    @apply bg-white w-full max-w-md rounded-2xl shadow p-8;
+  }
+  .login-form-container {
+    @apply w-full md:w-1/2 flex flex-col justify-center items-center bg-white px-8;
+  }
+
+  .logo-container {
+    @apply flex flex-col items-center;
+  }
+
+  .logo {
+    @apply w-auto mb-1;
+  }
+
+  .email-icon {
+    @apply w-auto mb-4 h-32;
+  } 
+
+  .form-box {
+    @apply w-full max-w-sm;
+  }
+
+  .form-title {
+    @apply text-3xl font-montserrat font-bold mb-1 text-center whitespace-nowrap;
+  }
+  
+  .new-form-container {
+    @apply flex flex-col items-center max-w-xs mx-auto}
+
+  .other-form-title {
+    @apply text-4xl font-montserrat font-bold mb-1 text-center whitespace-nowrap;
+  }
+  .form-subtitle {
+    @apply text-gray-500 font-montserrat font-semibold text-sm mb-6 text-center;
+  }
+  .google {
+    @apply w-5 h-5;
+  }
+  .form {
+    @apply space-y-4;
+  }
+
+  .error-message {
+    @apply text-red-500 font-montserrat text-sm mb-2;
+  }
+
+  .form-group input {
+    @apply w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500;
+  }
+
+  .holder {
+    @apply placeholder-black border rounded-lg w-full p-3 font-semibold font-inter;
+  }
+
+  .forgot-password-container {
+    @apply flex justify-end mb-4;
+  }
+
+  .forgot-password {
+    @apply text-sm font-montserrat font-semibold text-purple-600 hover:underline;
+  }
+
+  .submit-space {
+    @apply space-y-4;
+  }
+  
+  .submit-btn {
+  @apply w-full text-white py-4 rounded-lg hover:opacity-90 transition;
+  background: linear-gradient(to right, #5C2C90, #E7338A);
+  }
+
+  .signup-text {
+    @apply mt-4 text-sm font-montserrat font-semibold text-black text-center;
+  }
+
+  .signup-link {
+    @apply text-purple-600 font-montserrat hover:underline;
+  }
+
+  .divider {
+    @apply flex items-center my-6 font-montserrat text-gray-400 text-sm;
+  }
+
+  .divider::before,
+  .divider::after {
+    @apply flex-1 border-t border-gray-300;
+    content: "";
+  }
+
+  .divider span {
+    @apply px-2;
+  }
+
+  .social-btn {
+  @apply inline-flex items-center justify-center gap-4 border px-4 py-2 rounded-md hover:bg-gray-50 transition whitespace-nowrap;
+  }
+
+  .social-btn-apple {
+  @apply text-black font-montserrat text-lg;
+  }
+
+  .btn text{
+  @apply font-montserrat font-semibold text-sm;
+  }
+
+  .social-buttons {
+    @apply flex flex-row gap-4 justify-center;
+  } 
+
+  .code-box {
+    @apply w-12 h-12 text-center text-xl border-b-2 border-gray-400 focus:outline-none focus:border-purple-600
+  }
+
+  .code-container {
+    @apply flex justify-between gap-4 mb-4
+  }
+
+  .resend-code-btn {
+    @apply text-sm text-purple-600 font-montserrat text-left mb-6;
+  }
+
+  .resend-counter {
+    @apply opacity-50 font-montserrat hover:underline;
+  }
+
+  .message {
+    @apply text-center mt-4 font-montserrat ;
+  }
+
+  .error-message {
+    @apply text-red-500 font-montserrat text-sm mt-4 mb-2;
+  }
+
+  .privacy-policy {
+    @apply text-purple-600 hover:underline;
+  }
+
+  .disclaimer {
+    @apply text-xs text-gray-500 mt-2;
+  }
+
+  .connecting {
+    @apply animate-pulse text-lg text-center font-montserrat font-semibold mb-2;
+  }
+
+  .login-header {
+    @apply flex items-center justify-center font-montserrat gap-2 mb-6 text-gray-700;
+  }
+
+  .user-info {
+    @apply flex items-center gap-3 mb-6;
+  }
+
+  .user-avatar {
+    @apply w-16 h-16 rounded-full mb-2;
+  }
+
+  .error-handling {
+    @apply w-full bg-red-500 text-white py-2 rounded-lg mt-4 hover:bg-red-600 transition;
+  }
+  
+  .profile-name {
+    @apply font-semibold font-montserrat;
+  }
+
+  /* Hide image on small screens */
+  .login-image {
+    @apply hidden md:block md:w-1/2;
+  }
+
+  .login-image img {
+    @apply w-full h-full object-cover;
+  }
+}
